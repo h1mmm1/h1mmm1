@@ -56,10 +56,6 @@ int main() {
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=h1mmm1&layout=compact&theme=tokyonight&hide_border=true&hide=roff" height="165" alt="top languages" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=h1mmm1&theme=tokyo-night&hide_border=true&area=true&radius=10" width="100%" alt="activity graph" />
-</p>
-
 ## 🐍 Contribution Snake
 
 <picture>
