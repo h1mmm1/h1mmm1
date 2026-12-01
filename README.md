@@ -12,7 +12,7 @@
 
 ## 👋 About me
 
-สวัสดี! นักแข่งเขียนโปรแกรมสาย C++ ฝึกโจทย์จากหลายเวที ตั้งแต่ค่าย สอวน. ไปจนถึง CSES และ Kattis
+สวัสดี
 
 ```cpp
 #include <bits/stdc++.h>
@@ -22,7 +22,6 @@ struct Profile {
     string handle = "h1mmm1";
     string lang   = "C++";
     vector<string> grind = {"POSN", "TOI", "CSES", "Kattis", "OTOG", "crackncode"};
-    string motto  = "WA is just an AC that hasn't happened yet.";
 };
 
 int main() {
@@ -46,8 +45,8 @@ int main() {
 | 🧩 | [**CSES Problem Set**](https://github.com/h1mmm1/CSES) | แยก 11 หมวด ตั้งแต่ Introductory ถึง Advanced Techniques |
 | 🎈 | [**Kattis**](https://github.com/h1mmm1/kattis) | โจทย์จาก Kattis |
 | 🦦 | [**OTOG**](https://github.com/h1mmm1/otog) | โจทย์จาก OTOG |
-| 🔐 | [**crackncode**](https://github.com/h1mmm1/crackncode) | contest รายเดือน ปี 2022–2024 |
-| 🏮 | [**Junior Dev**](https://github.com/h1mmm1/Junior-Dev) | Loy Krathong Contest และ POSN1 |
+| 🔐 | [**crackncode**](https://github.com/h1mmm1/crackncode) | contest ปี 2022–2024 |
+| 🏮 | [**Junior Dev**](https://github.com/h1mmm1/Junior-Dev) | POSN |
 
 ## 📊 Stats
 
